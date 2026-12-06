@@ -1,0 +1,59 @@
+2026-11-28 14:54:42 - Daemonization completed (cwd restored to: /Task_management_and_recovery)
+2026-11-28 14:54:42 [MAIN] - Daemon started with PID: 172076
+2026-11-28 14:54:42 [MAIN] - Log file: /Task_management_and_recovery/2026112814544228.log
+2026-11-28 14:54:42 [MAIN] - PID file: /Task_management_and_recovery/2026112814544228.pid
+2026-11-28 14:54:42 [MAIN] - Starting script task: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_submit.ps1
+2026-11-28 14:54:42 [SCRIPT] - Starting script: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_submit.ps1
+2026-11-28 14:54:42 [SCRIPT] - Script started with PID: 832
+Open a sqlite3 database name D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test.db successfully!
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+Uploading [./.vaspmate_recovery_833_1795877872_1.tmp] (69 bytes)Uploading [./.vaspmate_recovery_833_1795877872_1.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877872_1.tmp] [==================================================] 100% in 0.030s (2.2 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877873_2.tmp] (109 bytes)Uploading [./.vaspmate_recovery_833_1795877873_2.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877873_2.tmp] [==================================================] 100% in 0.053s (2.0 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877874_3.tmp] (941 bytes)Uploading [./.vaspmate_recovery_833_1795877874_3.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877874_3.tmp] [==================================================] 100% in 0.026s (35.3 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877875_4.tmp] (152 bytes)Uploading [./.vaspmate_recovery_833_1795877875_4.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877875_4.tmp] [==================================================] 100% in 0.025s (5.9 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877876_5.tmp] (52 bytes)Uploading [./.vaspmate_recovery_833_1795877876_5.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877876_5.tmp] [==================================================] 100% in 0.056s (0.9 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877876_6.tmp] (1768 bytes)Uploading [./.vaspmate_recovery_833_1795877876_6.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877876_6.tmp] [==================================================] 100% in 0.027s (63.9 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877877_7.tmp] (928 bytes)Uploading [./.vaspmate_recovery_833_1795877877_7.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877877_7.tmp] [==================================================] 100% in 0.045s (20.1 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877878_8.tmp] (822 bytes)Uploading [./.vaspmate_recovery_833_1795877878_8.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877878_8.tmp] [==================================================] 100% in 0.025s (32.1 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877887_9.tmp] (85 bytes)Uploading [./.vaspmate_recovery_833_1795877887_9.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877887_9.tmp] [==================================================] 100% in 0.023s (3.6 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877887_10.tmp] (69 bytes)Uploading [./.vaspmate_recovery_833_1795877887_10.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877887_10.tmp] [==================================================] 100% in 0.024s (2.8 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877888_11.tmp] (1773 bytes)Uploading [./.vaspmate_recovery_833_1795877888_11.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877888_11.tmp] [==================================================] 100% in 0.024s (72.1 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877889_12.tmp] (932 bytes)Uploading [./.vaspmate_recovery_833_1795877889_12.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877889_12.tmp] [==================================================] 100% in 0.024s (37.9 KB/s)
+Uploading [./.vaspmate_recovery_833_1795877890_13.tmp] (825 bytes)Uploading [./.vaspmate_recovery_833_1795877890_13.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795877890_13.tmp] [==================================================] 100% in 0.025s (32.2 KB/s)
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+Uploading [./.vaspmate_recovery_833_1795878012_14.tmp] (63 bytes)Uploading [./.vaspmate_recovery_833_1795878012_14.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795878012_14.tmp] [==================================================] 100% in 0.026s (2.4 KB/s)
+Uploading [./.vaspmate_recovery_833_1795878021_15.tmp] (56 bytes)Uploading [./.vaspmate_recovery_833_1795878021_15.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795878021_15.tmp] [==================================================] 100% in 0.028s (2.0 KB/s)
+Uploading [./.vaspmate_recovery_833_1795878022_16.tmp] (1525 bytes)Uploading [./.vaspmate_recovery_833_1795878022_16.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795878022_16.tmp] [==================================================] 100% in 0.025s (59.6 KB/s)
+Uploading [./.vaspmate_recovery_833_1795878023_17.tmp] (964 bytes)Uploading [./.vaspmate_recovery_833_1795878023_17.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795878023_17.tmp] [==================================================] 100% in 0.023s (40.9 KB/s)
+Uploading [./.vaspmate_recovery_833_1795878024_18.tmp] (840 bytes)Uploading [./.vaspmate_recovery_833_1795878024_18.tmp] [==================================================] 100%Uploaded [./.vaspmate_recovery_833_1795878024_18.tmp] [==================================================] 100% in 0.028s (29.3 KB/s)
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[test] Logging to: D:\DesktopFiles\last\VASPMATE_V2.3.0_Oct30_2026_win\exp\Task_management_and_recovery\test_VASPMATE.log
+[OK] Polling started for job 'test'!
+2026-11-28 15:09:28 [SCRIPT] - Script finished with exit code: 0
+2026-11-28 15:09:28 [SCRIPT] - ScriptTask finished successfully, terminating application
+2026-11-28 15:09:28 [SCRIPT] - ScriptTask exiting
+2026-11-28 15:09:28 [MAIN] - Termination request received
+2026-11-28 15:09:28 [MAIN] - All tasks have been stopped
+Successfully removed PID file: /Task_management_and_recovery/2026112814544228.pid
+2026-11-28 15:09:28 [MAIN] - PID file removed: /Task_management_and_recovery/2026112814544228.pid
+2026-11-28 15:09:28 [MAIN] - Daemon exiting
