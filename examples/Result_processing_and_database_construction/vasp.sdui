@@ -1,0 +1,283 @@
+DataBase: vasp.db
+MainTable: vaspinfo
+Auto_Symmetry_Analysis: On
+Name: Default
+Tab: Basic_Info
+Color: 225 225 225
+Textcolor: 0 0 25
+Group: NULL 10 10 385 560
+POSVIEW: NULL STRUCT 10 10 385 560
+GroupEnd
+Group: NULL 405 10 385 410
+Color: 220 220 255
+Output_Int: NULL ID 645 20 135 30
+Label: MaterialsID: 415 20 185 30
+Output_Char: NULL NAME 645 60 135 30
+Label: Formular: 415 60 185 30
+Choice: NULL Classification 645 100 135 30 Unary Binary Ternary Quaternary Others
+Label: Classification 415 100 185 30
+Output_Choice: NULL Crystal_system 645 140 135 30 Triclinic Monoclinic Orthorhombic Tetragonal Trigonal Hexagonal Cubic
+Label: Crystal_system: 415 140 185 30
+Output_Char: NULL Pearson_symbol 645 180 135 30
+Label: Pearson_symbol: 415 180 185 30
+Output_Char: NULL International_symbol 645 220 135 30
+Label: Space_Group 415 220 185 30
+Output_Float: NULL Band_gap 645 260 135 30
+Label: Band_Gap(eV) 415 260 185 30
+Output_Float: NULL Formation_energy 645 300 135 30
+Label: Formation_Energy(eV/Atom): 415 300 185 30
+Output_Choice: NULL Elastic_stability_conditions 645 340 135 30 Stable Unstable
+Label: Elastic_Stability: 415 340 185 30
+Output_Float: NULL Total_magnetization 645 380 135 30 
+Label: Magnetization(µB/f.u.): 415 380 185 30
+GroupEnd
+Message: NULL Description 405 430 385 140
+Textsize: 17
+TabEnd
+Tab: Crystal_Str.
+Group: Lattice: 10 30 385 290
+Color: 220 220 255
+Textsize: 17
+Float: NULL Lattice_a 255 40 135 30
+Label: a: 20 40 185 30
+Float: NULL Lattice_b 255 80 135 30
+Label: b: 20 80 185 30
+Float: NULL Lattice_c 255 120 135 30
+Label: c: 20 120 185 30
+Float: NULL Lattice_alpha 255 160 135 30
+Label: α: 20 160 185 30
+Float: NULL Lattice_beta 255 200 135 30
+Label: β: 20 200 185 30
+Float: NULL Lattice_gamma 255 240 135 30
+Label: γ: 20 240 185 30
+Float: NULL Lattice_volume 255 280 135 30
+Label: Volume: 20 280 185 30
+GroupEnd
+Group: Symmerty: 10 360 385 290
+Color: 220 220 255
+Textsize: 17
+Int: NULL System_size 255 370 135 30 
+Label: System_size 20 370 185 30
+Choice: NULL Crystal_system 255 410 135 30 Triclinic Monoclinic Orthorhombic Tetragonal Trigonal Hexagonal Cubic
+Label: Crystal_system: 20 410 185 30
+Char: NULL Pearson_symbol 255 450 135 30
+Label: Pearson_symbol: 20 450 185 30
+Char: NULL Hall_symbol 255 490 135 30
+Label: Hall_symbol: 20 490 185 30
+Char: NULL International_symbol 255 530 135 30
+Label: International_symbol: 20 530 185 30
+Int: NULL International_number 255 570 135 30
+Label: International_number: 20 570 185 30
+Char: NULL Pointgroup_symbol 255 610 135 30
+Label: Pointgroup_symbol: 20 610 185 30
+GroupEnd
+Text: Crystal_Structure: STRUCT 405 30 385 620
+Textsize: 17
+TabEnd
+Tab:  Electronic_Str.
+Group: Electronic_Property: 10 30 780 130
+Color: 220 220 255
+Textsize: 17
+Float: NULL Band_gap 255 40 135 30
+Label: Band_gap: 20 40 185 30
+Choice: NULL Bandgap_type 645 40 135 30 Direct Indirect
+Label: Bandgap_type: 415 40 185 30
+Choice: NULL Bond_type 255 80 135 30 Metallic Covalent Ionic
+Label: Bond_type: 20 80 185 30
+Float: NULL Fermi_energy 645 80 135 30
+Label: Fermi_energy: 415 80 185 30
+Float: NULL VBM_location 255 120 135 30 
+Label: VBM_location: 20 120 185 30
+Float: NULL CBM_location 645 120 135 30
+Label: CBM_location: 415 120 185 30
+GroupEnd
+Text: Band_Structure: Band_structure 10 200 385 370
+Textsize: 17
+Text: Density_of_State: Density_of_state 405 200 385 370
+Textsize: 17
+TabEnd
+Tab:  Thermodynamic_Pro.
+Group: Thermodynamic_Stablilty: 10 30 780 90
+Color: 220 220 255
+Textsize: 17
+Choice: NULL Thermodynamic_Stability 255 40 135 30 Unstable Stable
+Label: Thermodynamic_Stability: 20 40 185 30
+Float: NULL Formation_energy 645 40 135 30 
+Label: Formation_Energy(eV/Atom): 415 40 185 30
+Float: NULL Total_energy 255 80 135 30
+Label: Total_Energy(eV/Atom): 20 80 185 30
+Float: NULL Cohesive_energy 645 80 135 30 
+Label: Cohesive_Energy(eV/Atom): 415 80 185 30
+GroupEnd
+TabEnd
+Tab:  Mechanical_Pro.
+Group: Stiffness_Tensor: 10 30 385 225
+Color: 220 220 255
+Textsize: 17
+Table: NULL Stiffness_tensor 6 6 20 40 365 205
+GroupEnd
+Group: Compliance_Tensor: 10 295 385 225
+Color: 220 220 255
+Textsize: 17
+Table: NULL Compliance_tensor 6 6 20 300 365 205
+GroupEnd
+Group: Elastic_Properties: 405 30 385 490
+Color: 220 220 255
+Textsize: 17
+Float: NULL Voigt_Youngs_modulus 645 40 135 30
+Label: Voigt_Youngs_modulus: 415 40 185 30
+Float: NULL Voigt_shear_modulus 645 80 135 30
+Label: Voigt_shear_modulus: 415 80 185 30
+Float: NULL Voigt_bulk_modulus 645 120 135 30
+Label: Voigt_bulk_modulus: 415 120 185 30
+Float: NULL Voigt_Poisson_ratio 645 160 135 30
+Label: Voigt_Poisson_ratio: 415 160 185 30
+Float: NULL Reuss_Youngs_modulus 645 200 135 30
+Label: Reuss_Youngs_modulus: 415 200 185 30
+Float: NULL Reuss_shear_modulus 645 240 135 30
+Label: Reuss_shear_modulus: 415 240 185 30
+Float: NULL Reuss_bulk_modulus 645 280 135 30
+Label: Reuss_bulk_modulus: 415 280 185 30
+Float: NULL Reuss_Poisson_ratio 645 320 135 30
+Label: Reuss_Poisson_ratio: 415 320 185 30
+Float: NULL Hill_Youngs_modulus 645 360 135 30
+Label: Hill_Youngs_modulus: 415 360 185 30
+Float: NULL Hill_shear_modulus 645 400 135 30
+Label: Hill_shear_modulus: 415 400 185 30
+Float: NULL Hill_bulk_modulus 645 440 135 30
+Label: Hill_bulk_modulus: 415 440 185 30
+Float: NULL Hill_Poisson_ratio 645 480 135 30
+Label: Hill_Poisson_ratio: 415 480 185 30
+GroupEnd
+Group: Other_Properties: 10 560 780 130
+Color: 220 220 255
+Textsize: 17
+Float: NULL Pugh_ratio 645 570 135 30
+Label: Pugh_ratio: 415 570 185 30
+Float: NULL Cauchy_pressure 255 570 135 30
+Label: Cauchy_pressure: 20 570 185 30
+Float: NULL Chung_Buessem_anisotropy_index 255 610 135 30
+Label: Chung_Buessem_anisotropy_index: 20 610 185 30
+Float: NULL Universal_elastic_anisotropy_index  645 610 135 30
+Label: Universal_elastic_anisotropy_index: 415 610 185 30
+Choice: NULL Elastic_stability_conditions 255 650 135 30 Stable Unstable
+Label: Elastic_stability_conditions: 20 650 185 30
+GroupEnd
+TabEnd
+Tab:  Physchemical_Pro.
+Group: Magnetic_Properties: 10 30 385 90
+Color: 220 220 255
+Textsize: 17
+Choice: NULL Magnetism_ordering 255 40 135 30 Non-magnetic Ferromagnetic Antiferromagnetic Ferrimagnetic
+Label: Ordering: 20 40 185 30
+Float: NULL Total_magnetization 255 80 135 30 
+Label: Total_Magnetization(µB/f.u.): 20 80 185 30
+GroupEnd
+Text: Atomic_Magnetic_moment(µB): Atomic_magnetic_moment 405 30 385 90
+Textsize: 17
+TabEnd
+Tab: Suppl.
+Group: Calculation_detail: 10 30 780 410
+Color: 220 220 255
+Textsize: 17
+Char: NULL Potential_type 255 40 135 30
+Label: Potential_type: 20 40 185 30
+Char: NULL Functional_type 645 40 135 30 
+Label: Functional_type: 415 40 185 30
+Char: NULL Precise 255 80 135 30
+Label: Precise: 20 80 185 30
+Float: NULL Energy_cutoff 645 80 135 30 
+Label: Energy_cutoff(eV): 415 80 185 30
+Char: NULL Minimization_algorithm 255 120 135 30
+Label: Minimization_algorithm 20 120 185 30
+Char: NULL Electronic_convergence 645 120 135 30 
+Label: Electronic_convergence 415 120 185 30
+Char: NULL Self_consistent 255 160 135 30
+Label: Self-consistent: 20 160 185 30
+Char: NULL Intergration_scheme 645 160 135 30 
+Label: Intergration_scheme: 415 160 185 30
+Char: NULL Spin_polarization 255 200 135 30
+Label: Spin_polarization: 20 200 185 30
+Char: NULL Spin_orbit_coupling 645 200 135 30 
+Label: Spin-orbit_coupling: 415 200 185 30
+Char: NULL Relaxation 255 240 135 30
+Label: Relaxation: 20 240 185 30
+Float: NULL Pullay_stress 645 240 135 30 
+Label: Pullay_stress(kB): 415 240 185 30
+Char: NULL Ionic_update 255 280 135 30
+Label: Ionic_update: 20 280 185 30
+Char: NULL Ionic_convergence 645 280 135 30
+Label: Ionic_Convergence: 415 280 185 30
+Char: NULL MetaGGA_type 255 320 135 30
+Label: MetaGGA_type: 20 320 185 30
+Char: NULL Hybrid_type 645 320 135 30 
+Label: Hybrid_type: 415 320 185 30
+Char: NULL DFT_U_type 255 360 135 30 
+Label: DFT+U_type: 20 360 185 30
+Char: NULL VDW_D_type 645 360 135 30 
+Label: VDW+D_type: 415 360 185 30
+Char: NULL Solvation_model 255 400 135 30 
+Label: Solvation_Model: 20 400 185 30
+Char: NULL Dipole_correction 645 400 135 30 
+Label: Dipole_Correction: 415 400 185 30
+GroupEnd
+Text: INCAR INCAR 10 480 385 225
+Textsize: 17
+Text: KPOINTS KPOINTS 405 480 385 225
+Textsize: 17
+Text: Energy Energy_in_OUTCAR 10 745 385 225
+Textsize: 17
+Text: Stress Stress_in_OUTCAR 405 745 385 225
+Textsize: 17
+Text: Force Force_in_OUTCAR 10 1010 385 225
+Textsize: 17
+Text: Charge Charge_in_OUTCAR 405 1010 385 225
+Textsize: 17
+Text: Magnitization Magnitization_in_OUTCAR 10 1275 385 225
+Textsize: 17
+Text: Elasticity Elasticity_in_OUTCAR 405 1275 385 225
+Textsize: 17
+Tab: Job
+Group: Job: 10 30 780 170
+Color: 220 220 255
+Textsize: 17
+Char:  NULL JOB_ID 255 40 135 30
+Label: JOB_ID: 20 40 185 30
+Char:  NULL JOB_Name 645 40 135 30 
+Label: JOB_Name: 415 40 185 30
+Char:  NULL JOB_Time 255 80 135 30
+Label: JOB_Time: 20 80 185 30
+Char:  NULL JOB_User 645 80 135 30 
+Label: JOB_User: 415 80 185 30
+Char:  NULL JOB_User 255 120 135 30 
+Label: JOB_User: 20 120 185 30
+Char:  NULL JOB_Path 645 120 135 30
+Label: JOB_Path: 415 120 185 30
+Char:  NULL JOB_Error 645 160 135 30 
+Label: JOB_Error: 415 160 185 30
+GroupEnd
+TabEnd 
+Text: CONTCAR CONTCAR 10 1540 385 225
+Textsize: 17
+Text: POSCAR POSCAR 405 1540 385 225
+Textsize: 17
+TabEnd
+Tab: Ref.
+Group: Publisher: 10 30 780 130
+Color: 220 220 255
+Textsize: 17
+Char:  NULL Author 255 40 135 30
+Label: Author: 20 40 185 30
+Char:  NULL Affiliation 645 40 135 30 
+Label: Affiliation: 415 40 185 30
+Char:  NULL Email 255 80 135 30
+Label: Email: 20 80 185 30
+Char:  NULL Date 645 80 135 30 
+Label: Date: 415 80 185 30
+Char:  NULL Source 255 120 135 30
+Label: Source: 20 120 185 30
+Char:  NULL Source_ID 645 120 135 30 
+Label: Source_ID: 415 120 185 30
+GroupEnd
+Text: NULL Reference 10 170 780 400
+TabEnd 

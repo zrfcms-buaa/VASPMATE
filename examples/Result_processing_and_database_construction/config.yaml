@@ -1,0 +1,23 @@
+#ssh
+connection:
+host: your_host
+port: 22
+username: 'your_user'
+password: 'your_password'
+timeout: 30
+directories:
+local: ''
+remote: ''
+authentication:
+key_path: ''
+passphrase: ''
+advanced:
+compression: true
+log_level: warning
+#login_script:
+#  rules:
+#  - expect: ''
+#    send: ''
+#  - expect: ''
+#    send: ''
+#  script: ''
