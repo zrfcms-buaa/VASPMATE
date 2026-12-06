@@ -1,0 +1,59 @@
+SYSTEM  = M2X2C
+PREC    = Accurate
+ISTART  = 0
+ICHARG  = 2
+ISPIN   = 2 
+MAGMOM = 32*0 16*0 32*0 5*3
+#KPAR    = 4
+#NCORE   = 32
+
+
+# Electronic relaxation
+IVDW = 12
+ENCUT   = 520
+EDIFF   = 1e-5
+NELM = 500
+#LREAL  = .FALSE.
+#VOSKOWN = 1
+#IALGO  = 38
+ADDGRID = .TRUE.
+
+# Ionic relaxation
+NSW     = 0
+EDIFFG  = -0.01
+ISIF    = 2
+IBRION  = -1
+POTIM   = 0.2
+
+#DOS
+NEDOS   = 5000
+ISMEAR  = 0
+SIGMA   = 0.1 
+LORBIT  = 11
+
+# Symmetry
+#ISYM    = 0
+#SYMPRE = 1E-4 # 1E-5
+#PSTRESS = 500
+
+# DOS related values
+#EMIN   = 10.0
+#EMAX   = 10.0
+#EFERMI = 0.0
+#ISMEAR  = 0
+#SIGMA   = 0.1 
+
+# Write flags
+LWAVE   = .TRUE.
+LCHARG  = .TRUE.
+
+#AMIX = 0.2
+
+#LDAU     = .TRUE.
+#LDAUTYPE = 2
+#LDAUL    = 2 -1 -1
+#LDAUU    = 2.58 0.0  0.0
+#LDAUJ    = 0.0 0.0 0.0
+#LDAUPRINT= 2
+#LMAXMIX  = 4
+
