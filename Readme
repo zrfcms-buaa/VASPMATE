@@ -20,23 +20,27 @@
 *	>>>>>>>>>>>>  DIRECTLY RUN VASPMATE  <<<<<<<<<<<<
 *	We provide ready-to-use executables for Linux, MacOS and Windows in the bin directory.
 *	If you do not need to modify the source code, we strongly recommend
+*	  using them directly.
 *	>>>>>>>>>>>>>>>>>>> Running on a Linux system <<<<<<<<<<<<<<<<<<<
 *	Two builds are provided: linux/ for modern systems, and Kernel_old/
 *	for older systems (old kernel / old glibc), where the linux/ binary
 *	fails to start (e.g. "GLIBC_x.xx not found").
-*	(1) $ tar -xzvf VASPMATE_V2.3.0_Oct30_2026_linux.tar.gz
-*	(2) $ cd VASPMATE_V2.3.0_Oct30_2026_linux/linux/bin     (or Kernel_old)
-*	(3) $ chmod +x VASPMATE
-*	(4) $ ./VASPMATE
+*	(1) $ tar -xzvf VASPMATE-x.x.x.tar.gz
+*	(2) $ cd VASPMATE-x.x.x
+*	(3) $ cd bin
+*	(4) $ chmod +x VASPMATE
+*	(5) $ ./VASPMATE
 *	>>>>>>>>>>>>>>>>>>> Running on a MacOS system <<<<<<<<<<<<<<<<<<<
-*	(1) $ tar -xzvf VASPMATE_V2.3.0_Oct30_2026_mac.tar.gz
-*	(2) $ cd VASPMATE_V2.3.0_Oct30_2026_mac/mac_13/bin     (or mac_10.14)
-*	(3) $ chmod +x VASPMATE
-*	(4) $ ./VASPMATE
+*	(1) $ tar -xzvf VASPMATE-x.x.x.tar.gz
+*	(2) $ cd VASPMATE-x.x.x
+*	(3) $ cd bin
+*	(4) $ chmod +x VASPMATE
+*	(5) $ ./VASPMATE
 *	>>>>>>>>>>>>>>>>>>> Running on a Windows system <<<<<<<<<<<<<<<<<<<
-*	(1) $ tar -xzvf VASPMATE_V2.3.0_Oct30_2026_win.tar.gz
-*	(2) $ cd VASPMATE_V2.3.0_Oct30_2026_win/bin
-*	(3) $ .\VASPMATE.exe     (keep the 3 .dll files in the same folder)
+*	(1) $ tar -xzvf VASPMATE-x.x.x.tar.gz
+*	(2) $ cd VASPMATE-x.x.x
+*	(3) $ cd bin
+*	(4) $ .\VASPMATE.exe     (keep the 3 .dll files in the same folder)
 *	
 *	>>>>>>>>>>>>>>>>>>> Compiling VASPMATE <<<<<<<<<<<<<<<<<<<
 *	As an open-source software, VASPMATE allows users to modify the source code
@@ -54,10 +58,10 @@
 *	       Download the deps package matching your platform, extract it, rename the folder
 *	       to "deps" and place it in the path listed below, then run make.
 *	       (If the "deps" folder already exists in the package, skip this step.)
-*	         deps_Win.tar.gz        -> VASPMATE_..._win/deps
-*	         deps_Linux.tar.gz      -> VASPMATE_..._linux/linux/deps
-*	         deps_Linux_old.tar.gz  -> VASPMATE_..._linux/Kernel_old/deps
-*	         deps_Mac.tar.gz        -> VASPMATE_..._mac/mac_13/deps   (and mac_10.14/deps)
+*	         deps_Win.tar.gz        -> VASPMATE-x.x.x/deps
+*	         deps_Linux.tar.gz      -> VASPMATE-x.x.x/deps
+*	         deps_Linux_old.tar.gz  -> VASPMATE-x.x.x/deps
+*	         deps_Mac.tar.gz        -> VASPMATE-x.x.x/deps
 *	     Option B: download the libraries yourself from their official sources:
 *	       OpenSSL  https://www.openssl.org/
 *	       libssh2  https://www.libssh2.org/
@@ -76,8 +80,8 @@
 *	>>>>>>>>>>>>>>>>>>> Compiling on a Linux system <<<<<<<<<<<<<<<<<<<
 *	It is assumed that gcc and g++ compilers are already installed
 *	  by default on Linux systems:
-*	>>tar -xzvf VASPMATE_V2.3.0_Oct30_2026_linux.tar.gz
-*	>>cd VASPMATE_V2.3.0_Oct30_2026_linux/linux      (or Kernel_old)
+*	>>tar -xzvf VASPMATE-x.x.x.tar.gz
+*	>>cd VASPMATE-x.x.x
 *	>>make
 *	After completing the above operations, if the following interface appears,
 *	  it means the compilation is successful:
@@ -87,8 +91,8 @@
 *	>>>>>>>>>>>>>>>>>>> Compiling on a MacOS system <<<<<<<<<<<<<<<<<<<
 *	It is assumed that gcc and g++ compilers are already installed
 *	  by default on MacOS systems:
-*	>>tar -xzvf VASPMATE_V2.3.0_Oct30_2026_mac.tar.gz
-*	>>cd VASPMATE_V2.3.0_Oct30_2026_mac/mac_13      (or mac_10.14)
+*	>>tar -xzvf VASPMATE-x.x.x.tar.gz
+*	>>cd VASPMATE-x.x.x
 *	>>make
 *	After completing the above operations, if the following interface appears,
 *	  it means the compilation is successful:
@@ -103,10 +107,10 @@
 *	gcc-g++, gcc-core, libcrypt-devel, mingw64-x86_64-gcc-core, perl,
 *	  cmake and make under Cygwin.)
 *	Then, navigate to the "home" folder under the installation path and copy the
-*	VASPMATE_V2.3.0_Oct30_2026_win.tar.gz file to this folder.
+*	VASPMATE-x.x.x.tar.gz file to this folder.
 *	Launch the Cygwin64 Terminal program, and in the new window, enter:
-*	>>tar -xzvf VASPMATE_V2.3.0_Oct30_2026_win.tar.gz
-*	>>cd VASPMATE_V2.3.0_Oct30_2026_win
+*	>>tar -xzvf VASPMATE-x.x.x.tar.gz
+*	>>cd VASPMATE-x.x.x
 *	>>make
 *	If the following interface appears, it means the compilation is successful:
 *	The installed VASPMATE.exe is saved in the "bin" folder.
