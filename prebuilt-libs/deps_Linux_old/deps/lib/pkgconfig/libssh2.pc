@@ -1,0 +1,21 @@
+###########################################################################
+# libssh2 installation details
+#
+# Copyright (C) The libssh2 project and its contributors.
+# SPDX-License-Identifier: BSD-3-Clause
+###########################################################################
+
+prefix=/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libssh2
+URL: https://libssh2.org/
+Description: Library for SSH-based communication
+Version: 1.11.1
+Requires: libcrypto,zlib
+Requires.private: libcrypto,zlib
+Libs: -L${libdir} -lssh2  -L/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps/lib -lssl -L/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps/lib -lcrypto -L/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps/lib -lz
+Libs.private:  -L/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps/lib -lssl -L/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps/lib -lcrypto -L/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps/lib -lz
+Cflags: -I${includedir}

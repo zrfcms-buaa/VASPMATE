@@ -1,0 +1,9 @@
+prefix=/home/zrfcms11/hzy/VASPMATE_ver/VASPMATE_V2.1.0_Oct12_2025/deps
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include 
+
+Name: OpenSSL
+Description: Secure Sockets Layer and cryptography libraries and tools
+Version: 3.4.2
+Requires: libssl libcrypto
